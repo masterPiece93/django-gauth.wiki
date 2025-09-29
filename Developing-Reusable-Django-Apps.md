@@ -1,4 +1,4 @@
-# Developing Reusable Django Apps
+# Introduction
 
 - Keypoints is developing reusable django apps
 - How to package a it as python package
